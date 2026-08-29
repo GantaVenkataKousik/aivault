@@ -507,6 +507,17 @@ const tools: Tool[] = [
     features: ["Code generation", "Debugging assistance", "Explanation", "Online IDE integration"],
     lastUpdated: "2023-10-12",
   },
+  {
+    id: "agent-qa",
+    name: "Agent QA",
+    description: "Natural-language regression testing for web, Android, and iOS. The package has no software fee; configured model, browser, or device providers may charge.",
+    category: "coding-development",
+    tags: ["Regression Testing", "Web Testing", "Mobile Testing"],
+    url: "https://github.com/vostride/agent-qa",
+    pricing: "No software fee / Provider costs may apply",
+    features: ["Natural-language tests", "Self-healing UI actions", "Execution memory", "Dashboard and CLI"],
+    lastUpdated: "2026-08-29",
+  },
   
   // Voice & Audio
   {
